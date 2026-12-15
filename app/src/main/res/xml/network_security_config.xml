@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Every request carries an API key, so plaintext HTTP is refused outright and only the
+  system CA store is trusted. Trusting user-installed certificates would let anyone who
+  can add a certificate to the phone read the keys with an intercepting proxy.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

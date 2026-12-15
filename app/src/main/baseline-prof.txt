@@ -1,0 +1,4 @@
+# Ember's own code is small and nearly all of it runs when the keyboard opens, so all of it is
+# compiled ahead of time. Compose and the other libraries ship their own profiles.
+HSPLpl/jldgroup/ember/**->**(**)**
+Lpl/jldgroup/ember/**;

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDF6F0"/><stop offset="1" stop-color="#FCEBDD"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="54" cy="54" r="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0.55" stop-color="#FF6A3D" stop-opacity="0.2"/><stop offset="1" stop-color="#FF6A3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blob" x1="36" y1="32" x2="74" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC873"/><stop offset="0.45" stop-color="#FF7A4D"/><stop offset="1" stop-color="#E8383F"/>
+    </linearGradient>
+    <radialGradient id="hi" cx="47" cy="38" r="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.4"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="url(#bg)"/>
+  <circle cx="54" cy="54" r="33" fill="url(#glow)"/>
+  <path fill="url(#blob)" d="M54,30.5c8.5,-1.5 17.5,2 21.5,9.5c4,7.5 3.5,17 -1.5,23.5c-5,6.5 -13.5,10 -21.5,8.5c-8,-1.5 -15,-7.5 -17.5,-15.5c-2.5,-8 0.5,-16.5 6.5,-21.5c3.5,-3 8,-4 12.5,-4.5z"/>
+  <circle cx="47" cy="38" r="9" fill="url(#hi)"/>
+</svg>

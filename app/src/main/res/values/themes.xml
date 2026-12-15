@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ember" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <!-- there is a real dark theme, so nothing may be inverted on top of it -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
