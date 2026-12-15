@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/realcgslav/ember/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/realcgslav/ember?color=e8583f"></a>
   <img alt="Android 13+" src="https://img.shields.io/badge/Android-13%2B-3ddc84">
   <img alt="Kotlin and Jetpack Compose" src="https://img.shields.io/badge/Kotlin-Compose-7f52ff">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue"></a>
