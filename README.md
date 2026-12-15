@@ -125,15 +125,6 @@ scripts/release.sh --dry-run   # same, without publishing
 
 The script refuses to publish an APK signed with a key other than the one in `CERT_SHA256`. Builds run locally on purpose, so the signing key never leaves your machine.
 
-### Xiaomi HyperOS and MIUI
-
-These systems ask for confirmation on screen during `adb install` and fail with `INSTALL_FAILED_USER_RESTRICTED` if nobody taps it. `pm install` skips the prompt:
-
-```bash
-adb push app/build/outputs/apk/release/app-release.apk /data/local/tmp/ember.apk
-adb shell pm install -r /data/local/tmp/ember.apk
-```
-
 ## Architecture
 
 ```
